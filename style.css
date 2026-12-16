@@ -7,17 +7,19 @@
 @font-face { font-family: "CMU Sans Serif"; src: url("fonts/cmu-sans-serif-700-roman.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 
 :root {
-  --ink: #111;
-  --ink-2: #555;
-  --accent: #1f3a5f;
-  --rule: #c9ced6;
+  color-scheme: dark;
+  --ink: #e7edf5;
+  --ink-2: #abb7c7;
+  --accent: #93b4d8;
+  --rule: #3a4657;
+  --background: #11151b;
   --left: 8.5rem;
   --gap: 1.25rem;
 }
 * { box-sizing: border-box; }
 html { font-size: 18px; -webkit-text-size-adjust: 100%; }
 body {
-  margin: 0; background: #fff; color: var(--ink);
+  margin: 0; background: var(--background); color: var(--ink);
   font-family: "CMU Sans Serif", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   line-height: 1.5; font-kerning: normal;
 }
@@ -87,6 +89,7 @@ footer a { color: var(--ink-2); }
 /* Impression : la page devient un CV d'une ou deux feuilles */
 @media print {
   @page { margin: 15mm; }
+  :root { color-scheme: light; --ink: #111; --ink-2: #555; --accent: #1f3a5f; --rule: #c9ced6; --background: #fff; }
   html { font-size: 10.5pt; }
   nav, footer { display: none; }
   .masthead { padding-top: 0; border-bottom: 1px solid var(--accent); }
