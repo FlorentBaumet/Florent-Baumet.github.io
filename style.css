@@ -1,5 +1,5 @@
-/* Mise en page façon CV LaTeX (moderncv, style classique) : fond blanc, encre noire,
-   une seule couleur d'accent (bleu marine), police Computer Modern Unicode Sans (licence SIL OFL, voir fonts/OFL-CMU.txt).
+/* Mise en page façon CV LaTeX (moderncv, style classique) : fond sombre,
+   une seule couleur d'accent (bleu clair), police Computer Modern Unicode Sans (licence SIL OFL, voir fonts/OFL-CMU.txt).
    Colonne de gauche pour les dates et les intitulés, colonne de droite pour le contenu ; une seule colonne sur téléphone. */
 
 @font-face { font-family: "CMU Sans Serif"; src: url("fonts/cmu-sans-serif-500-roman.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
